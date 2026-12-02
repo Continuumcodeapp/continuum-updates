@@ -3,6 +3,15 @@
     <channel>
         <title>Continuum</title>
         <item>
+            <title>0.98.4</title>
+            <pubDate>Wed, 02 Dec 2026 21:25:36 +0000</pubDate>
+            <sparkle:version>624</sparkle:version>
+            <sparkle:shortVersionString>0.98.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Continuumcodeapp/continuum-updates/releases/download/mac-updates/Continuum-0.98.4-arm64.zip" length="353144493" type="application/octet-stream" sparkle:edSignature="mfieXaq+a9J3hUtJ2ID84CZFCx/myp0iVnVAAzrJWcD99sPmYxiyqH1j33Cm4kgacDfe7oyKwAfDUhnO5z2mAg=="/>
+        </item>
+        <item>
             <title>0.98.3</title>
             <pubDate>Wed, 02 Dec 2026 18:01:33 +0000</pubDate>
             <sparkle:version>623</sparkle:version>
